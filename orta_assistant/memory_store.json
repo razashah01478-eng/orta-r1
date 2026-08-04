@@ -1,0 +1,26 @@
+{
+  "facts": {},
+  "history": [
+    {
+      "role": "user",
+      "content": "سی شٹ ڈاؤن کر دو",
+      "time": "2026-08-04T14:30:14.305984"
+    },
+    {
+      "role": "assistant",
+      "content": "Sir, kya aap waqai system shutdown karna chahte hain? Confirm karne ke liye 'Orta, confirm' boliye.",
+      "time": "2026-08-04T14:30:14.307974"
+    },
+    {
+      "role": "user",
+      "content": "ہاں ہاں کر دو",
+      "time": "2026-08-04T14:30:29.219339"
+    },
+    {
+      "role": "assistant",
+      "content": "### System Shutdown Procedure\n\nSir, mein aapko system shutdown karne ki procedure bataunga. Lekin pehle, mein aapko yeh bata dena chahta hoon ki system shutdown karne se aapke sabhi ongoing tasks band ho jayenge, aur aapke unsaved data ko nuksan pahunch sakta hai.\n\n#### Shutdown Steps:\n* Aapke operating system ke hisab se, shutdown procedure alag alag ho sakti hai. Yeh rahi kuch common steps:\n + Windows: Start menu par click karein, phir Power button par click karein, aur phir \"Shut down\" par click karein.\n + macOS: Apple menu par click karein, phir \"Shut Down\" par click karein.\n + Linux: Aapke Linux distribution ke hisab se, shutdown command alag alag ho sakta hai. Aam taur par, `sudo shutdown -h now` command use kiya jata hai.\n* Aapko shutdown confirmation dialog box dikhai dega. Yeh confirm karne ke liye ki aap system shutdown karna chahte hain, \"Shut down\" par click karein.\n\n#### Important:\n* Aapke system ki battery life ko bachane ke liye, shutdown karne se pehle aapko apne laptop ko charge kar lena chahiye.\n* Aapke system par installed software aur applications ko shutdown karne se pehle close kar lena chahiye, taaki unsaved data ko nuksan na pahunche.\n\nSir, agar aapko koi aur madad chahiye, toh bataiye.",
+      "time": "2026-08-04T14:30:29.222287"
+    }
+  ],
+  "summary": ""
+}

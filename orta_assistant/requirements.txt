@@ -1,0 +1,63 @@
+groq>=0.11.0
+python-dotenv>=1.0.0
+SpeechRecognition>=3.10.0
+edge-tts>=6.1.0
+playsound==1.2.2
+pyttsx3>=2.90
+wikipedia>=1.4.0
+pyaudio>=0.2.13
+
+# ---- Computer-control features (Step 6) ----
+# Volume control (Windows). On Mac/Linux the volume functions gracefully
+# report "not supported" instead of crashing.
+pycaw>=20230407; platform_system == "Windows"
+comtypes>=1.2.0; platform_system == "Windows"
+# Screen brightness control (Windows/Linux, limited macOS support)
+screen-brightness-control>=0.16.0
+# Screenshots
+pyautogui>=0.9.54
+# Clipboard read/write
+pyperclip>=1.8.2
+# Safe delete -> sends files to Recycle Bin / Trash instead of permanent delete
+send2trash>=1.8.2
+# Battery status
+psutil>=5.9.0
+
+# ---- Desktop GUI (Phase 2) ----
+# Professional PySide6 app: python gui_app.py
+# Voice mode (main.py) and text mode (text_mode.py) still work standalone.
+PySide6>=6.6.0
+# Recycle Bin control (Windows only)
+winshell>=0.6; platform_system == "Windows"
+pywin32>=306; platform_system == "Windows"
+
+# ---- Intent Engine / AI Agent (Phase 2 - this update) ----
+# Fuzzy/typo-tolerant matching for the new Intent Recognition System.
+# Optional: the engine degrades to plain substring matching if missing.
+rapidfuzz>=3.0.0
+# Free, no-API-key image/web search used for "show me X images" and
+# inline thumbnail previews in the GUI chat.
+duckduckgo_search>=8.0.0
+requests>=2.31.0
+# OCR - reading text from screenshots/images. Also requires the
+# Tesseract OCR binary itself to be installed on the OS:
+#   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+#   Mac:     brew install tesseract
+#   Linux:   sudo apt install tesseract-ocr
+pytesseract>=0.3.10
+Pillow>=10.0.0
+# GPU stats (optional, Nvidia only) for the "system info" command.
+# If not installed, system_info.py just reports "no dedicated GPU".
+gputil>=1.4.0
+# Browser automation agent (new tab / back / forward / refresh /
+# summarize webpage). After installing, also run once:
+#   playwright install chromium
+playwright>=1.40.0
+
+# ---- ORTA R1 local API server (bridges the Flutter UI to this Python backend) ----
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+# Needed by FastAPI to parse multipart/form-data (image upload in the
+# web chat UI's "attach" button -> /api/chat_image).
+python-multipart>=0.0.9
+
